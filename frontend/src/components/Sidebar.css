@@ -1,0 +1,92 @@
+.sidebar {
+  position: fixed;         /* Fixed to viewport */
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;           /* Full viewport height */
+  z-index: var(--z-sticky);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-8) var(--space-4);
+  background: var(--edu-surface);
+  border-right: 1px solid rgba(0,0,0,0.06);
+  overflow: hidden;        /* Contain internal scroll areas */
+}
+
+.sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0 var(--space-2) var(--space-2);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.sidebar__logo {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-lg);
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(74,144,226,0.2), rgba(123,97,255,0.2));
+}
+
+.sidebar__logo img {
+  display: block;
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.sidebar__title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--edu-text);
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  overflow-y: auto;        /* Scroll links if they overflow */
+  flex: 1;                 /* Take remaining height so footer stays at bottom */
+}
+
+.sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  color: var(--edu-text);
+  border-radius: var(--radius-lg);
+  border: 1px solid transparent;
+  transition: background var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.sidebar__link:hover {
+  background: rgba(74, 144, 226, 0.12);
+  border-color: rgba(74, 144, 226, 0.2);
+}
+
+.sidebar__link.active {
+  background: var(--edu-gradient);
+  color: white;
+  border-color: transparent;
+}
+
+.sidebar__icon {
+  width: 22px;
+  text-align: center;
+}
+
+.sidebar__footer {
+  margin-top: auto;        /* Push to bottom in flex column */
+  border-top: 1px solid rgba(0,0,0,0.06);
+  padding-top: var(--space-4);
+  background: var(--edu-surface);
+}
+
+.sidebar__logout {
+  color: var(--edu-error);
+}

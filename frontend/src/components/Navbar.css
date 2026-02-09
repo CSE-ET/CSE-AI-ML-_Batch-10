@@ -1,0 +1,60 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--primary-600);
+    color: white;
+    padding: 15px 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .logo:hover {
+    transform: scale(1.05);
+  }
+  
+  .nav-right {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .nav-btn {
+    padding: 8px 16px;
+    border: none;
+    background: white;
+    color: var(--primary-600);
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .nav-btn:hover {
+    background: var(--gray-100);
+    color: var(--primary-700);
+  }
+  
+  .nav-btn.logout {
+    background: var(--error-500);
+    color: white;
+  }
+  
+  .nav-btn.logout:hover {
+    background: var(--error-600);
+  }
+  
+  /* Add padding to body content so it doesn't hide behind fixed navbar */
+  body {
+    padding-top: 70px;
+  }
+  

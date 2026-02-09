@@ -1,0 +1,122 @@
+.signup-container {
+    /* Brand palette to align with landing */
+    --edu-primary: #38b6ff;
+    --edu-bg: #071823;
+    --edu-surface: #0e2432;
+    --edu-text: #e6f2fb;
+    --edu-text-muted: #b7c7d4;
+
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0e344c 0%, #102a3a 50%, #0b2030 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    color: var(--edu-text);
+  }
+
+  .signup-card {
+    position: relative;
+    background: var(--edu-surface);
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.6s ease-in-out;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .signup-card h2 {
+    color: var(--edu-primary);
+    margin-bottom: 10px;
+  }
+
+  .signup-card p {
+    color: var(--edu-text-muted);
+    margin-bottom: 25px;
+  }
+
+  .signup-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.08);
+    font-size: 15px;
+    transition: all 0.2s ease;
+    background: #0b2030;
+    color: var(--edu-text);
+  }
+
+  .signup-form input::placeholder { color: #9cb1bf; }
+  .signup-form input:focus {
+    border-color: rgba(56,182,255,0.6);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(56,182,255,0.15);
+  }
+
+  .signup-form button {
+    width: 100%;
+    background: var(--edu-primary);
+    color: #081621;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 8px 16px rgba(56,182,255,0.15);
+  }
+
+  .signup-form button:hover { filter: brightness(0.95); }
+
+  .error-text {
+    color: #ef4444;
+    margin-bottom: 10px;
+    background: rgba(239,68,68,0.1);
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(239,68,68,0.2);
+  }
+
+  .success-text {
+    color: #22c55e;
+    margin-bottom: 10px;
+    background: rgba(34,197,94,0.1);
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(34,197,94,0.2);
+  }
+
+  .signup-footer {
+    margin-top: 15px;
+    font-size: 14px;
+    color: var(--edu-text-muted);
+  }
+
+  .signup-footer .link {
+    color: var(--edu-primary);
+    cursor: pointer;
+    font-weight: 700;
+    transition: color 0.3s ease;
+  }
+
+  .signup-footer .link:hover {
+    filter: brightness(0.95);
+    text-decoration: underline;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
